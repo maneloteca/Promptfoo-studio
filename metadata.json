@@ -1,0 +1,6 @@
+{
+  "name": "Promptfoo Studio",
+  "description": "Real-time LLM evaluation, red-teaming, and token/latency analytics workbench with Promptfoo CLI parity for Gemini and OpenAI-compatible endpoints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
